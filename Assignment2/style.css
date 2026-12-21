@@ -1,0 +1,174 @@
+/* ---- General page styles ---- */
+* {
+  box-sizing: border-box; /*includes an element's padding and border inside its specified width and height */
+}
+
+body {
+  font-family:
+    "Lucida Sans", "Lucida Grande", Geneva, Verdana, sans-serif; /*Lucida Sans as main font and rest as fallback*/
+  line-height: 1.5; /*1.5 times the normal line height*/
+  margin: 0; /*zero margin over the body*/
+  background-color: #f0f5f4; /*page background color*/
+  color: #1f2933; /*page text color*/
+}
+
+/* ---- Headings ---- */
+h1,
+h2,
+h3 {
+  color: #134e4a; /*heading text color*/
+}
+
+/* ---- Header ---- */
+header {
+  text-align: center;           /*align the items in header at center*/
+  background-color: #134e4a;            /*background color of the header*/
+  color: #ffffff;           /*text color inside the header*/
+  padding: 30px 20px;           /*adds padding around header*/
+}
+
+header h1 {
+  color: #ffffff;           /*h1 text color inside the header tag*/
+}
+
+/* ---- Navigation bar ---- */
+nav {
+  display: flex;            /*CSS layout to align items in one-axis(row in this case)*/
+  justify-content: center;          /*aligns the items inside the flexbox at the center of the axis*/
+  flex-wrap: wrap;          /*moves the links to new line if needed*/
+  gap: 16px;            /*gap between two items*/
+}
+/* ---- Nav and footer links ---- */
+.link {
+  color: #ffffff;           /*text color of the links*/
+  text-decoration: none;            /* removes the underline of the link */
+  padding: 8px 20px;            /* adds padding around the link items */
+  border-radius: 8px;           /* defines the radius of the border around the links */
+}
+
+.link:hover {
+  background-color: #0f766e;            /* changes the background when hovered over the links */
+}
+
+/* ---- White card around each section ---- */
+.section-card{
+    background-color: #FFFFFF;
+    padding:20px;
+    margin:20px 0;
+    border:1px solid #C9DAD7;
+    border-radius: 10px;
+}
+
+/* ---- Centred main area with a readable width ---- */
+main {
+    max-width: 800px;
+    margin: 0 auto;   /* 0 top and bottom, equal space left and right */
+    padding: 0 16px;  /* breathing room on small screens */
+}
+
+
+
+/* ---- Round profile picture ---- */
+.profile-pic{
+    width:  150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.web-link{
+    text-decoration: none;
+    color:#238780;
+}
+
+.web-link:hover{
+    text-decoration: underline;
+}
+/* ---- Hobbies and goals: side by side, wrapping on narrow screens ---- */
+.columns-container{
+    display:flex;           /* flex display on the parent div */
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+/* ---- Each column: grow, shrink, starting width ---- */
+.column{
+    flex:1 1 250px;
+}
+
+/* ---- Education table ---- */
+.table{
+    width: 100%;
+    border-collapse:collapse;       /*merges neighbouring border cells into one*/
+}
+
+th, td {
+    border: 1px solid #C9DAD7;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #134E4A;      /*gives background color to table headings*/
+    color: #FFFFFF;
+}
+
+/* ---- Contact form ---- */
+/* Text fields, dropdown and message box */
+input:not([type="radio"]):not([type="checkbox"]),       /* :not makes sure the fields aren't selected */
+select,
+textarea {
+    display: block;          /* puts the field below its label */
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #9DB8B4;
+    border-radius: 6px;
+    font:inherit;           /* uses the font used in the page */
+} 
+
+/* When the cursor is in a field */
+input:not([type="radio"]):not([type="checkbox"]):focus,
+select:focus,                       /* focus styles the elements only when it's clicked(focused on) */
+textarea:focus {
+    border-color: #0F766E;
+    outline: 3px solid #D5E8E4;
+    background-color: #F0F5F4;
+}
+
+/* ---- Gender and interests groups ---- */
+fieldset {
+    border: 1px solid #9DB8B4;
+    border-radius: 6px;
+}
+
+/* Send button */
+/* ---- Send button ---- */
+button {
+    background-color: #0F766E;
+    color: #FFFFFF;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #134E4A;
+}
+
+/* ---- Footer ---- */
+footer{
+    background-color: #D5E8E4;
+    padding:20px 20px;
+    text-align: center;
+    color:#115E59;
+}
+
+.footer-link{
+    color:#115E59;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
